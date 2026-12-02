@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!-- saved from url=(0060)https://voter-turnout-detective.khakipin8.chatgpt.site/#exit -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Voter Turnout Detective</title><style>
+:root{--ink:#123c35;--green:#176b58;--gold:#d5a83c;--bg:#f3f7f5}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Arial,sans-serif}header{background:var(--ink);color:white;padding:56px max(5vw,calc((100vw - 1150px)/2)) 60px}header small{color:#ecd18a;letter-spacing:.15em}h1{font-size:clamp(40px,7vw,76px);line-height:1.05;margin:20px 0}header p{max-width:680px;font-size:22px}nav{position:sticky;top:0;background:white;border-bottom:1px solid #ccdcd5;padding:14px 5vw;display:flex;gap:25px;flex-wrap:wrap;z-index:2}a{color:var(--green);font-weight:bold}main{max-width:1150px;margin:auto;padding:32px 22px}section{padding:30px 0 45px;border-bottom:1px solid #cadbd2;scroll-margin-top:95px}h2{font-size:34px;line-height:1.2}h3{font-size:23px;margin-top:0}.meta{color:#4c6860;font-size:16px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.community{background:white;padding:26px;border-top:5px solid var(--green)}.community:nth-child(even){border-color:var(--gold)}.sky{height:55px;display:flex;align-items:end;gap:7px;margin-bottom:24px;opacity:.65}.sky i{display:block;width:30px;background:#9bc1b0}.sky i:nth-child(1){height:26px}.sky i:nth-child(2){height:49px}.sky i:nth-child(3){height:36px}.sky i:nth-child(4){height:55px}.sky i:nth-child(5){height:29px}table{border-collapse:collapse;width:100%;background:white}th,td{text-align:left;padding:16px;border-bottom:1px solid #dbe6df}th{background:var(--ink);color:white}input,textarea,select,button{font:inherit}input,textarea,select{padding:12px;border:1px solid #9fb8ad;border-radius:5px;background:white;color:var(--ink)}textarea{width:100%;min-height:115px;display:block;margin:9px 0 24px}input[type=number]{width:100px}button{background:var(--green);color:white;border:0;padding:13px 21px;cursor:pointer;border-radius:5px}button:hover{background:#10513f}button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.light{background:white;color:var(--ink);border:1px solid #9fb8ad}.formula{font-size:24px;background:#dfede5;padding:24px;margin:24px 0}.options{display:grid;grid-template-columns:1fr 1fr;gap:12px}.option{padding:16px;background:white;display:flex;align-items:center;gap:12px;cursor:pointer}.option input{width:22px;height:22px}.cost{margin-left:auto;font-weight:bold;white-space:nowrap}.budget{font-size:24px;font-weight:bold;padding:16px 0}.warn{color:#a23324}.callout{border-left:5px solid var(--gold);padding:12px 24px;background:#fff9e8;margin:28px 0}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}.save{font-size:15px;color:#48665a}.tablewrap{overflow-x:auto}.progress{height:5px;background:#d7e5dc}.progress span{display:block;height:100%;background:var(--gold);width:0;transition:width .2s}footer{padding:30px 0;color:#4c6860;font-size:15px}@media(max-width:700px){.grid,.options{grid-template-columns:1fr}nav{gap:14px;font-size:16px}th,td{padding:10px}h2{font-size:29px}header{padding:35px 22px}input[type=number]{width:78px}}@media print{nav,button,.save{display:none}header{background:white;color:var(--ink);padding:10px}h1{font-size:35px}textarea{min-height:60px}section{break-inside:avoid}.grid{display:block}.community{margin:12px 0}}
+</style><style id="__wb_font_loader">
+    /* Optimist Extra Light */
+    @font-face {
+      font-family: 'Optimist';
+      src:
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_XLt.woff2') format('woff2'),
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_XLt.woff') format('woff');
+      font-weight: 200;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Optimist';
+      src:
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_XLtIt.woff2') format('woff2'),
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_XLtIt.woff') format('woff');
+      font-weight: 200;
+      font-style: normal;
+    }
+
+    /* Optimist Light */
+    @font-face {
+      font-family: 'Optimist';
+      src:
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_Lt.woff2') format('woff2'),
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_Lt.woff') format('woff');
+      font-weight: 200;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Optimist';
+      src:
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_LtIt.woff2') format('woff2'),
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_LtIt.woff') format('woff');
+      font-weight: 200;
+      font-style: italic;
+    }
+
+    /* Optimist Regular */
+    @font-face {
+      font-family: 'Optimist';
+      src:
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_Rg.woff2') format('woff2'),
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_Rg.woff') format('woff');
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Optimist';
+      src:
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_It.woff2') format('woff2'),
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_It.woff') format('woff');
+      font-weight: 400;
+      font-style: italic;
+    }
+
+    /* Optimist SemiBold */
+    @font-face {
+      font-family: 'Optimist';
+      src:
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_SBd.woff2') format('woff2'),
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_SBd.woff') format('woff');
+      font-weight: 600;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Optimist';
+      src:
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_SBdIt.woff2') format('woff2'),
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_SBdIt.woff') format('woff');
+      font-weight: 600;
+      font-style: italic;
+    }
+
+    /* Optimist Bold */
+    @font-face {
+      font-family: 'Optimist';
+      src:
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_Bd.woff2') format('woff2'),
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_Bd.woff') format('woff');
+      font-weight: 700;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Optimist';
+      src:
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_BdIt.woff2') format('woff2'),
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/Optimist_W_BdIt.woff') format('woff');
+      font-weight: 700;
+      font-style: italic;
+    }
+
+    /* Wikibuy Icon Font */
+    @font-face {
+      font-family: 'wikibuy-iconfont';
+      src:
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/wikibuy-iconfont.woff') format('woff'),
+        url('chrome-extension://nenlahapcbofgnanklpelkaejcehkggg/assets/font/wikibuy-iconfont.svg') format('svg');
+      font-weight: normal;
+      font-style: normal;
+    }
+  </style></head><body><header><small>AP GOVERNMENT / 5.2 VOTER TURNOUT</small><h1>Voter Turnout<br>Detective</h1><p>Four communities. One election. Investigate who votes, what gets in the way, and which solutions fit the evidence.</p><p class="meta" style="color:#c5ddd1">Solo or pairs · 40–50 minutes · All communities and data are fictional</p></header><nav><a href="https://voter-turnout-detective.khakipin8.chatgpt.site/#evidence">Evidence</a><a href="https://voter-turnout-detective.khakipin8.chatgpt.site/#patterns">Find patterns</a><a href="https://voter-turnout-detective.khakipin8.chatgpt.site/#diagnosis">Diagnose</a><a href="https://voter-turnout-detective.khakipin8.chatgpt.site/#plan">Build a plan</a><a href="https://voter-turnout-detective.khakipin8.chatgpt.site/#exit">Exit response</a></nav><div class="progress"><span id="progress" style="width: 0%;"></span></div><main><p class="save">Responses save in this browser when available. They do not submit to your teacher. Download your work before leaving a shared device.</p><label>Your name(s) and class/block <input id="names" placeholder="Name / Block" style="width:min(100%,480px)"></label>
+<section id="evidence"><p class="meta">YOUR CASE FILE</p><h2>Does low turnout mean people do not care?</h2><p>You are election researchers. Explain the patterns, evaluate possible causes, and recommend a targeted participation plan. Support every claim with evidence.</p><div class="tablewrap"><table><tbody><tr><th>Community</th><th>Citizen voting-age population</th><th>Votes cast</th></tr><tr><td>Harbor Heights</td><td>10,000</td><td>7,200</td></tr><tr><td>College Crossing</td><td>10,000</td><td>3,800</td></tr><tr><td>Workington</td><td>10,000</td><td>4,600</td></tr><tr><td>Newbridge</td><td>10,000</td><td>5,500</td></tr></tbody></table></div><div class="grid" style="margin-top:25px">
+<article class="community"><div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><h3>Harbor Heights</h3><p>Many older, long-term residents. Active neighborhood organizations. Candidates regularly visit.</p></article><article class="community"><div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><h3>College Crossing</h3><p>Many young adults and recent movers. Confusion about registration. Campaigns rarely contact residents.</p></article><article class="community"><div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><h3>Workington</h3><p>Many residents work unpredictable shifts. Transportation to voting sites is difficult. Strong interest in local issues.</p></article><article class="community"><div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><h3>Newbridge</h3><p>Many newly eligible voters. Registration assistance is available. Many doubt officials listen to them.</p></article></div></section>
+<section id="patterns"><p class="meta">PART 1 / 8–10 MINUTES</p><h2>Find the pattern</h2><div class="formula">Turnout (%) = votes cast ÷ citizen voting-age population × 100</div><p>Enter each turnout rate, then check your calculations. Show your work in the response below.</p><div class="grid" id="rates"><label>Harbor Heights <input type="number" id="rate0" min="0" max="100" step="0.1" aria-label="Harbor Heights turnout percentage"> %</label><label>College Crossing <input type="number" id="rate1" min="0" max="100" step="0.1" aria-label="College Crossing turnout percentage"> %</label><label>Workington <input type="number" id="rate2" min="0" max="100" step="0.1" aria-label="Workington turnout percentage"> %</label><label>Newbridge <input type="number" id="rate3" min="0" max="100" step="0.1" aria-label="Newbridge turnout percentage"> %</label></div><div class="actions"><button id="check">Check calculations</button><span id="feedback" role="status"></span></div><label>Show your calculations.<textarea id="calculations"></textarea></label><label>What is the highest-to-lowest gap in percentage points?<textarea id="gap"></textarea></label><label>Why do equal population sizes make comparing vote totals straightforward here?<textarea id="equal"></textarea></label><label>Evaluate: “College Crossing’s low turnout proves its residents do not care about politics.” Cite evidence and explain what these data cannot establish.<textarea id="claim"></textarea></label></section>
+<section id="diagnosis"><p class="meta">PART 2 / 12–15 MINUTES</p><h2>Diagnose the problem</h2><p>Pairs: investigate all four communities. Solo: investigate two. Demographic patterns do not determine how every individual behaves.</p><div class="callout"><strong>Factor types</strong><br>Demographic: population characteristics.<br>Institutional/access: registration rules, time, or transportation.<br>Motivational/organizational: efficacy, interest, outreach, or mobilization.</div><p>For each community, identify a factor, classify it, cite profile evidence, explain how it could affect turnout, and name additional information needed to test your explanation.</p><div id="diagnoses"><label>Harbor Heights<textarea id="diagnosis0" placeholder="Factor and type; evidence; mechanism; missing information"></textarea></label><label>College Crossing<textarea id="diagnosis1" placeholder="Factor and type; evidence; mechanism; missing information"></textarea></label><label>Workington<textarea id="diagnosis2" placeholder="Factor and type; evidence; mechanism; missing information"></textarea></label><label>Newbridge<textarea id="diagnosis3" placeholder="Factor and type; evidence; mechanism; missing information"></textarea></label></div></section>
+<section id="plan"><p class="meta">PART 3 / 12–15 MINUTES</p><h2>Spend your turnout budget</h2><label>Choose your community <select id="community"><option value="">Select a community</option><option>Harbor Heights</option><option>College Crossing</option><option>Workington</option><option>Newbridge</option></select></label><p>You have six fictional budget points. Choose actions that address the evidence. These are classroom costs, not actual program prices.</p><div class="options" id="options"><label class="option"><input id="opt0" type="checkbox" data-cost="2"><span>Registration assistance and deadline information</span><span class="cost">2 pts</span></label><label class="option"><input id="opt1" type="checkbox" data-cost="1"><span>Nonpartisan reminders: when and where to vote</span><span class="cost">1 pt</span></label><label class="option"><input id="opt2" type="checkbox" data-cost="2"><span>Transportation to existing voting locations</span><span class="cost">2 pts</span></label><label class="option"><input id="opt3" type="checkbox" data-cost="2"><span>Community meetings with officials and follow-up</span><span class="cost">2 pts</span></label><label class="option"><input id="opt4" type="checkbox" data-cost="2"><span>Peer organizers who contact eligible voters</span><span class="cost">2 pts</span></label><label class="option"><input id="opt5" type="checkbox" data-cost="1"><span>Broad social media awareness campaign</span><span class="cost">1 pt</span></label></div><div class="budget" id="budget" aria-live="polite">0 / 6 points</div><label>Explain how every choice addresses a barrier in your community.<textarea id="rationale"></textarea></label><label>Reject one alternative. Why does it fit less well?<textarea id="rejected"></textarea></label><label>Why might your plan still fail? What evidence would you collect to evaluate it?<textarea id="evaluation"></textarea></label><details class="callout"><summary><strong>Research twist: open after drafting your plan</strong></summary><p>A neighboring community used the same program and turnout increased. Does this prove the program caused the increase? Identify another possible explanation and one comparison that would strengthen the claim.</p><textarea id="twist" aria-label="Response to research twist"></textarea></details></section>
+<section id="exit"><p class="meta">PART 4 / 5–8 MINUTES</p><h2>Your individual exit response</h2><p><strong>A community has competitive elections, but many eligible voters believe their participation will make no difference.</strong></p><p>Identify the concept. Explain its possible effect on turnout. Propose one targeted action and explain one limitation.</p><label>Student 1 / independent response<textarea id="exit1"></textarea></label><label>Student 2 / independent response, if working in a pair<textarea id="exit2"></textarea></label><details><summary>Finished early? Try the extension.</summary><p>How might turnout differ between presidential and midterm elections? Why can you not calculate the size of that change from these data?</p><textarea id="extension" aria-label="Extension response"></textarea></details><div class="actions"><button id="download">Download responses (.txt)</button><button class="light" id="print">Print / save PDF</button><button class="light" id="reset">Clear this browser’s responses</button></div><p class="save">There is no teacher submission system or class roster on this site. Your teacher will tell you how to turn in your downloaded work.</p></section><footer>Original fictional classroom investigation. AP U.S. Government &amp; Politics, Topic 5.2. Calculations use the citizen voting-age population as the denominator. No real community data.</footer></main><script>
+const names=['Harbor Heights','College Crossing','Workington','Newbridge'];const answers=[72,38,46,55];const items=[['Registration assistance and deadline information',2],['Nonpartisan reminders: when and where to vote',1],['Transportation to existing voting locations',2],['Community meetings with officials and follow-up',2],['Peer organizers who contact eligible voters',2],['Broad social media awareness campaign',1]];
+document.querySelector('#rates').innerHTML=names.map((n,i)=>`<label>${n} <input type="number" id="rate${i}" min="0" max="100" step="0.1" aria-label="${n} turnout percentage"> %</label>`).join('');document.querySelector('#diagnoses').innerHTML=names.map((n,i)=>`<label>${n}<textarea id="diagnosis${i}" placeholder="Factor and type; evidence; mechanism; missing information"></textarea></label>`).join('');document.querySelector('#options').innerHTML=items.map((x,i)=>`<label class="option"><input id="opt${i}" type="checkbox" data-cost="${x[1]}"><span>${x[0]}</span><span class="cost">${x[1]} pt${x[1]>1?'s':''}</span></label>`).join('');
+const fields=[...document.querySelectorAll('input,textarea,select')];const key='voter-turnout-detective-v1';try{const saved=JSON.parse(localStorage.getItem(key)||'{}');fields.forEach(e=>{if(e.type==='checkbox')e.checked=!!saved[e.id];else e.value=saved[e.id]||''})}catch{}
+function update(){let cost=fields.filter(e=>e.type==='checkbox'&&e.checked).reduce((a,e)=>a+Number(e.dataset.cost),0);const b=document.querySelector('#budget');b.textContent=`${cost} / 6 points${cost>6?' — revise your plan to stay within budget':''}`;b.classList.toggle('warn',cost>6);let done=fields.filter(e=>e.type==='checkbox'?e.checked:e.value.trim()).length;document.querySelector('#progress').style.width=(done/fields.length*100)+'%'}
+document.addEventListener('input',()=>{try{localStorage.setItem(key,JSON.stringify(Object.fromEntries(fields.map(e=>[e.id,e.type==='checkbox'?e.checked:e.value]))))}catch{}update()});update();
+document.querySelector('#check').onclick=()=>{let entered=answers.map((a,i)=>document.querySelector('#rate'+i).value);let correct=entered.filter((v,i)=>v!==''&&Math.abs(Number(v)-answers[i])<.01).length;document.querySelector('#feedback').textContent=correct===4?'All four calculations are correct. Continue to your explanations.':`${correct} of 4 correct. Divide votes cast by 10,000, then multiply by 100.`};document.querySelector('#print').onclick=()=>window.print();document.querySelector('#download').onclick=()=>{let lines=['VOTER TURNOUT DETECTIVE',...fields.filter(e=>e.type!=='checkbox').map(e=>{const label=e.labels?.[0]?.textContent.trim()||e.getAttribute('aria-label')||e.id;return label+'\n'+e.value+'\n'}),'SELECTED INTERVENTIONS',...items.filter((_,i)=>document.querySelector('#opt'+i).checked).map(x=>x[0]+' ('+x[1]+' points)')];let url=URL.createObjectURL(new Blob([lines.join('\n')],{type:'text/plain'}));let a=document.createElement('a');a.href=url;a.download='Voter_Turnout_Detective_Responses.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};document.querySelector('#reset').onclick=()=>{if(confirm('Clear all saved responses on this browser? Download your work first.')){try{localStorage.removeItem(key)}catch{}fields.forEach(e=>{if(e.type==='checkbox')e.checked=false;else e.value=''});document.querySelector('#feedback').textContent='';update()}};
+</script>
+</body></html>
